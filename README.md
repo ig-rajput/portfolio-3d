@@ -1,40 +1,101 @@
-# Rajput X Offsecs — Sraban Kumar Singh
+# Rajput X Offsecs
 
-Monochrome 3D Offensive Cybersecurity Portfolio built with **React**, **TypeScript**, **Vite**, **Three.js**, **React Three Fiber**, **Drei**, **Framer Motion**, **Tailwind CSS**, and **Lucide React**.
+### Personal Portfolio — Sraban Kumar Singh
 
----
+A personal portfolio built to showcase my work, projects, and learning journey in offensive cybersecurity.
 
-## Modular Data Files (`src/data/`)
+The site uses a monochrome design with interactive 3D elements and subtle animations. It is built with React, TypeScript, and Three.js.
 
-All portfolio details, repositories, skills, experience, and certifications are editable directly from:
-
-- [`src/data/profile.ts`](src/data/profile.ts) — Identity, bio, education, TryHackMe/CTF stats & profile URL placeholder, contact coordinates.
-- [`src/data/expertise.ts`](src/data/expertise.ts) — Six core offensive cybersecurity & research cards.
-- [`src/data/projects.ts`](src/data/projects.ts) — Five GitHub projects (`python-port-scanner`, `nmap-recon-tool`, `mini-password-cracker`, `basic-phishing-simulation`, `Swasthya-Triage`).
-- [`src/data/skills.ts`](src/data/skills.ts) — Categorized monochrome skills grid without fabricated proficiency bars.
-- [`src/data/experience.ts`](src/data/experience.ts) — Cybersecurity Trainee (CyberDojo), CTF Player (TryHackMe), CyberDojo training, and B.Tech CSE (SIET / BPUT).
-- [`src/data/certifications.ts`](src/data/certifications.ts) — Five completed certifications with editable `imageUrl` and `verificationUrl` slots.
+**Live Website:** https://rajputxoffsecs.pages.dev
 
 ---
 
-## Local Development
+## Tech Stack
+
+- React + TypeScript
+- Vite
+- Three.js
+- React Three Fiber & Drei
+- Framer Motion
+- Tailwind CSS
+- Lucide React
+
+## What's Inside
+
+- **About:** My background, education, and interests.
+- **Expertise:** Offensive security, penetration testing, reconnaissance, and related areas.
+- **Projects:** Personal development and cybersecurity projects.
+- **Skills:** Tools, technologies, and platforms I work with.
+- **Experience:** CyberDojo training, TryHackMe, and academic background.
+- **Certifications:** Completed cybersecurity courses and certifications.
+- **Contact:** Ways to reach me.
+
+## Featured Projects
+
+| Project | Description |
+|---|---|
+| [Python Port Scanner](https://github.com/ig-rajput/python-port-scanner) | Multithreaded TCP port scanner built with Python. |
+| [Nmap Recon Tool](https://github.com/ig-rajput/nmap-recon-tool) | Python tool for automating Nmap reconnaissance. |
+| [Mini Password Cracker](https://github.com/ig-rajput/mini-password-cracker) | Dictionary-based SHA-256 password testing tool. |
+| [Basic Phishing Simulation](https://github.com/ig-rajput/basic-phishing-simulation) | Flask-based phishing awareness demonstration. |
+| [Swasthya Triage](https://github.com/ig-rajput/Swasthya-Triage) | Multimodal healthcare triage support project. |
+
+## Run Locally
+
+Clone the repository:
 
 ```bash
+git clone https://github.com/ig-rajput/portfolio-3d.git
 cd portfolio-3d
+```
+
+Install dependencies:
+
+```bash
 npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
-Or from the workspace root:
+Create a production build:
 
 ```bash
-npm run dev
 npm run build
+```
+
+Preview the production build:
+
+```bash
 npm run preview
 ```
 
+## Project Structure
+
+```text
+portfolio-3d/
+├── public/
+├── src/
+│   ├── components/
+│   ├── data/
+│   ├── assets/
+│   └── ...
+├── index.html
+├── package.json
+└── vite.config.ts
+```
+
+Portfolio content is maintained in `src/data/`, making it easier to update profile information, projects, skills, experience, and certifications.
+
+## Contact
+
+- **GitHub:** https://github.com/ig-rajput
+- **LinkedIn:** https://www.linkedin.com/in/sraban-kumar-singh-972583249
+- **Email:** rajput.offsecs@gmail.com
+
 ---
 
-## Contact Form Behavior
-
-The contact form in `src/components/Contact.tsx` validates inputs client-side and dispatches via `mailto:rajput.offsecs@gmail.com` to open the visitor's default email client without relying on a fake backend. If you later connect a form API (e.g., Formspree, Web3Forms, or a custom endpoint), replace `handleSubmit` in `src/components/Contact.tsx` with a `fetch()` POST call.
+*Built and maintained by Sraban Kumar Singh.*
